@@ -1,0 +1,389 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chick'n J Grill House | Dine In & Takeout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Oswald:wght@500;600;700&family=Playball&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Chick'n J Grill House home">
+        <img class="brand-logo" src="ChicknJ LOGO.png" alt="Chick'n J Grill House logo">
+        <span>
+          <span class="brand-name">Chick'n J</span>
+          <span class="brand-sub">Grill House</span>
+          <span class="brand-service">Dine In &amp; Takeout</span>
+        </span>
+      </a>
+      <span class="header-note">Dine In &amp; Takeout</span>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+      </button>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#menu">Menu</a>
+        <a href="#deals">Deals</a>
+        <a href="#locations">Locations</a>
+        <button class="reserve-pill" type="button" data-open-reservation>Reserve</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy-wrap">
+          <div class="stamp">Freshly<br>Grilled<br>Every Day</div>
+          <h1 id="hero-title">Chick'n J<br>Grill House</h1>
+          <div class="hero-kicker">Freshly Grilled Every Time!</div>
+          <p class="hero-copy">Flame-kissed chicken, pork BBQ, liempo, fragrant rice, halo-halo, and bilao bundles made for barkada meals, family lunches, and takeout cravings.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#menu">View Full Menu</a>
+            <button class="button button-secondary" type="button" data-open-reservation>Reserve a Table</button>
+          </div>
+        </div>
+
+        <div class="food-scene" aria-hidden="true">
+          <span class="chili"></span>
+          <span class="calamansi"></span>
+          <img class="hero-bilao hero-bilao-small" src="Small.png" alt="">
+          <img class="hero-bilao hero-bilao-medium" src="Medium.png" alt="">
+          <img class="hero-bilao hero-bilao-large" src="Large.png" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Dine In &amp; Takeout Menu</span>
+            <h2 id="menu-title">Grill House Favorites</h2>
+          </div>
+          <p class="section-note">Menu lines use dotted leaders like the original printed board, with rugged banners and banana-leaf green accents.</p>
+        </div>
+
+        <div class="menu-board">
+          <article class="menu-panel">
+            <h3 class="panel-title">Rice Meals</h3>
+            <p class="includes">Includes fragrant rice</p>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-line"><span class="item-name">Leg + Thigh</span><span class="leader"></span><span class="price">P129</span></div>
+                <p class="description">Grilled leg &amp; thigh</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-line"><span class="item-name">Breast + Wings</span><span class="leader"></span><span class="price">P139</span></div>
+                <p class="description">Grilled breast fillet &amp; wings</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-line"><span class="item-name">Pork BBQ (3 pcs)</span><span class="leader"></span><span class="price">P154</span></div>
+                <p class="description">3 pieces juicy pork bbq</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-line"><span class="item-name">Liempo</span><span class="leader"></span><span class="price">P154</span></div>
+                <p class="description">Tender and flavorful grilled liempo</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="menu-panel">
+            <h3 class="panel-title">Unli Rice</h3>
+            <p class="includes">Includes unlimited rice</p>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-line"><span class="item-name">Leg + Thigh</span><span class="leader"></span><span class="price">P154</span></div>
+                <p class="description">Unlimited rice, grilled leg &amp; thigh</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-line"><span class="item-name">Breast + Wings</span><span class="leader"></span><span class="price">P164</span></div>
+                <p class="description">Unlimited rice, grilled breast &amp; wings</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-line"><span class="item-name">Pork BBQ (3 pcs)</span><span class="leader"></span><span class="price">P179</span></div>
+                <p class="description">Unlimited rice, 3 pieces pork bbq</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-line"><span class="item-name">Liempo</span><span class="leader"></span><span class="price">P179</span></div>
+                <p class="description">Unlimited rice, grilled liempo</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="menu-panel">
+            <h3 class="panel-title">Ala Carte</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-line"><span class="item-name">1 pc Pork BBQ</span><span class="leader"></span><span class="price">P45</span></div>
+                <p class="description">Perfect as a side or on its own</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-line"><span class="item-name">Leg + Thigh</span><span class="leader"></span><span class="price">P109</span></div>
+                <p class="description">Juicy and perfectly grilled</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-line"><span class="item-name">Breast + Wings</span><span class="leader"></span><span class="price">P119</span></div>
+                <p class="description">Tender, juicy and full of flavor</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-line"><span class="item-name">Liempo</span><span class="leader"></span><span class="price">P134</span></div>
+                <p class="description">Grilled to perfection</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-line"><span class="item-name">Halo Halo</span><span class="leader"></span><span class="price">P60</span></div>
+                <p class="description">+ P10 for takeout boxes</p>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad deals" id="deals" aria-labelledby="deals-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Ihaw Sarap, Sulit Pa</span>
+            <h2 id="deals-title">Bilao Deals &amp; Specials</h2>
+          </div>
+          <p class="section-note">Group-ready grilled favorites, budget meals, and creamy desserts for dine-in or takeout.</p>
+        </div>
+
+        <div class="special-grid">
+          <div class="special-stack">
+            <article class="quick-special">
+              <h3>Student Meal</h3>
+              <p>1pc bbq w/ rice</p>
+              <p class="deal-price">65 php</p>
+            </article>
+
+            <article class="why-card">
+              <h3>Specials &amp; Desserts</h3>
+              <ul class="dessert-list">
+                <li>
+                  <div class="menu-line"><span class="item-name">Creamy Leche Flan (Big Size)</span><span class="leader"></span><span class="price">80 php</span></div>
+                </li>
+                <li>
+                  <div class="menu-line"><span class="item-name">Creamy Leche Flan (Small Size)</span><span class="leader"></span><span class="price">35 php</span></div>
+                </li>
+              </ul>
+            </article>
+
+            <article class="why-card">
+              <h3>Why Choose Us?</h3>
+              <ul class="why-list">
+                <li><span class="check">&#10003;</span>Freshly grilled</li>
+                <li><span class="check">&#10003;</span>Quality ingredients</li>
+                <li><span class="check">&#10003;</span>Great taste</li>
+                <li><span class="check">&#10003;</span>Affordable prices</li>
+                <li><span class="check">&#10003;</span>Fast &amp; friendly service</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="bilao-grid">
+            <article class="deal-card">
+              <span class="deal-size">Small</span>
+              <h3>Good for 8-10 pax</h3>
+              <div class="deal-price">950 php</div>
+              <ul class="deal-includes" aria-label="Small bilao includes">
+                <li><span>2pcs. Liempo</span><span></span></li>
+                <li><span>3pcs. Legs</span><span></span></li>
+                <li><span>3pcs. Wings</span><span></span></li>
+              </ul>
+              <img class="bilao-photo" src="Small.png" alt="Small Ihaw Sarap Bilao deal">
+            </article>
+
+            <article class="deal-card">
+              <span class="deal-size">Medium</span>
+              <h3>Good for 12-15 pax</h3>
+              <div class="deal-price">1,500 php</div>
+              <ul class="deal-includes" aria-label="Medium bilao includes">
+                <li><span>3pcs. Liempo</span><span></span></li>
+                <li><span>10pcs. BBQ</span><span></span></li>
+                <li><span>3pcs. Legs</span><span></span></li>
+                <li><span>3pcs. Wings</span><span></span></li>
+              </ul>
+              <img class="bilao-photo" src="Medium.png" alt="Medium Ihaw Sarap Bilao deal">
+            </article>
+
+            <article class="deal-card">
+              <span class="deal-size">Large</span>
+              <h3>Good for 20-25 pax</h3>
+              <div class="deal-price">2,500 php</div>
+              <ul class="deal-includes" aria-label="Large bilao includes">
+                <li><span>5pcs. Liempo</span><span></span></li>
+                <li><span>16pcs. BBQ</span><span></span></li>
+                <li><span>5pcs. Legs</span><span></span></li>
+                <li><span>5pcs. Wings</span><span></span></li>
+              </ul>
+              <img class="bilao-photo" src="Large.png" alt="Large Ihaw Sarap Bilao deal">
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="locations" aria-labelledby="locations-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Branches</span>
+            <h2 id="locations-title">Locations &amp; Contact</h2>
+          </div>
+          <p class="section-note">Visit a nearby Chick'n J Grill House branch or call ahead for takeout.</p>
+        </div>
+
+        <div class="locations-grid">
+          <article class="location-card">
+            <h3>Baybayin Branch</h3>
+            <p>Brgy. Baybayin, Rosario, Philippines, 4225</p>
+            <a class="phone" href="tel:+639995587212">0999 558 7212</a>
+          </article>
+
+          <article class="location-card">
+            <h3>Namunga Branch</h3>
+            <p>Brgy. Namunga, Rosario, Batangas</p>
+            <a class="phone" href="tel:+639623418561">0962 341 8561</a>
+          </article>
+
+          <article class="location-card">
+            <h3>Padre Garcia, Batangas</h3>
+            <p>V. Luna Street, Padre Garcia, Philippines, 4224</p>
+            <a class="phone" href="tel:+639193915020">0919 391 5020</a>
+          </article>
+
+          <article class="location-card">
+            <h3>San Antonio, Quezon</h3>
+            <p>Poblacion, San Antonio, Quezon</p>
+            <a class="phone" href="tel:+639393282178">0939 328 2178</a>
+          </article>
+
+          <article class="location-card incoming">
+            <h3>Ibaan, Batangas</h3>
+            <p>Incoming Branch - Not Yet Open</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="reservation-cta" aria-labelledby="bottom-reservation-title">
+    <div class="container reservation-cta-inner">
+      <div>
+        <span class="eyebrow">Plan Your Visit</span>
+        <h2 id="bottom-reservation-title">Reserve a Table</h2>
+        <p>Send your preferred date, time, branch, and party size. The restaurant team can review the request before confirming availability.</p>
+      </div>
+      <button class="button button-primary" type="button" data-open-reservation>Open Reservation Form</button>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <span class="footer-script">Chick'n J Grill House</span>
+      <span>Dine In &amp; Takeout Menu &middot; Freshly Grilled Every Time!</span>
+    </div>
+    <p class="legal-note"><strong>Created by Kim Harrie Abel.</strong> This sample website is a private concept demo for proposal purposes only. It is not publicized, not an official live website, and should be reviewed for final pricing, menu details, photos, ordering workflow, and business approval before any public launch.</p>
+  </footer>
+
+  <dialog class="reservation-modal" aria-labelledby="reservation-title">
+    <div class="modal-card">
+      <button class="modal-close" type="button" aria-label="Close reservation form" data-close-reservation>&times;</button>
+      <span class="eyebrow">Reservation Request</span>
+      <h2 id="reservation-title">Save a Seat</h2>
+      <p>Complete the form and Chick'n J Grill House can review your preferred branch, date, and time.</p>
+
+      <form class="reservation-form" action="https://formspree.io/f/xeeypdpy" method="POST">
+        <input type="hidden" name="_subject" value="New Chick'n J Grill House Reservation Request">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="reservation-name">Name</label>
+            <input id="reservation-name" name="name" type="text" autocomplete="name" required>
+          </div>
+
+          <div class="form-field">
+            <label for="reservation-phone">Phone</label>
+            <input id="reservation-phone" name="phone" type="tel" autocomplete="tel" required>
+          </div>
+
+          <div class="form-field">
+            <label for="reservation-email">Email</label>
+            <input id="reservation-email" name="email" type="email" autocomplete="email" required>
+          </div>
+
+          <div class="form-field">
+            <label for="reservation-branch">Branch</label>
+            <select id="reservation-branch" name="branch" required>
+              <option value="">Select branch</option>
+              <option>Baybayin Branch</option>
+              <option>Namunga Branch</option>
+              <option>Padre Garcia, Batangas</option>
+              <option>San Antonio, Quezon</option>
+              <option>Ibaan, Batangas - Incoming</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="reservation-date">Date</label>
+            <input id="reservation-date" name="date" type="date" required>
+          </div>
+
+          <div class="form-field">
+            <label for="reservation-time">Time</label>
+            <input id="reservation-time" name="time" type="time" required>
+          </div>
+
+          <div class="form-field">
+            <label for="reservation-guests">Guests</label>
+            <input id="reservation-guests" name="guests" type="number" min="1" max="80" required>
+          </div>
+
+          <div class="form-field">
+            <label for="reservation-type">Visit Type</label>
+            <select id="reservation-type" name="visit_type" required>
+              <option>Dine In</option>
+              <option>Takeout Pickup</option>
+              <option>Bilao Deal Inquiry</option>
+            </select>
+          </div>
+
+          <div class="form-field full">
+            <label for="reservation-message">Notes</label>
+            <textarea id="reservation-message" name="message" placeholder="Preferred meal, special request, or bilao size"></textarea>
+          </div>
+        </div>
+
+        <button class="button button-primary" type="submit">Send Reservation</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog class="message-modal success-modal" aria-labelledby="success-title">
+    <div class="modal-card">
+      <h2 id="success-title">Reservation Sent</h2>
+      <p>Your reservation request was successfully submitted. Please wait for branch confirmation before your visit.</p>
+      <div class="message-actions">
+        <button class="button button-primary" type="button" data-close-message>Done</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="message-modal unavailable-modal" aria-labelledby="unavailable-title">
+    <div class="modal-card">
+      <h2 id="unavailable-title">Reservation Unavailable</h2>
+      <p>Online reservation is currently unavailable. Please call 0962 341 8561, 0999 558 7212, 0919 391 5020, or 0939 328 2178 for assistance.</p>
+      <div class="message-actions">
+        <button class="button button-primary" type="button" data-close-message>Okay</button>
+      </div>
+    </div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
+
