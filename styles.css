@@ -33,6 +33,12 @@
       overflow-x: hidden;
     }
 
+    body.modal-open {
+      position: fixed;
+      width: 100%;
+      overflow: hidden;
+    }
+
     body::before {
       content: "";
       position: fixed;
@@ -899,11 +905,14 @@
     .reservation-modal,
     .message-modal {
       width: min(620px, calc(100% - 28px));
+      max-height: calc(100dvh - 28px);
       padding: 0;
       color: var(--ink);
       background: transparent;
       border: 0;
-      overflow: visible;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
     }
 
     .message-modal {

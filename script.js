@@ -5,6 +5,39 @@
     const formStatus = document.querySelector(".form-status");
     const successModal = document.querySelector(".success-modal");
     const unavailableModal = document.querySelector(".unavailable-modal");
+    const allModals = [reservationModal, successModal, unavailableModal];
+    let lockedScrollY = 0;
+
+    const lockPageScroll = () => {
+      if (document.body.classList.contains("modal-open")) {
+        return;
+      }
+
+      lockedScrollY = window.scrollY;
+      document.body.style.top = `-${lockedScrollY}px`;
+      document.body.classList.add("modal-open");
+    };
+
+    const unlockPageScroll = () => {
+      document.body.classList.remove("modal-open");
+      document.body.style.top = "";
+      window.scrollTo(0, lockedScrollY);
+    };
+
+    const openModal = (modal) => {
+      lockPageScroll();
+      modal.showModal();
+    };
+
+    const unlockWhenAllClosed = () => {
+      if (!allModals.some((modal) => modal.open)) {
+        unlockPageScroll();
+      }
+    };
+
+    allModals.forEach((modal) => {
+      modal.addEventListener("close", unlockWhenAllClosed);
+    });
 
     navToggle.addEventListener("click", () => {
       const isOpen = navLinks.classList.toggle("is-open");
@@ -26,7 +59,7 @@
         navToggle.setAttribute("aria-expanded", "false");
         formStatus.textContent = "";
         formStatus.classList.remove("is-error");
-        reservationModal.showModal();
+        openModal(reservationModal);
       });
     });
 
@@ -79,12 +112,12 @@
         reservationForm.reset();
         formStatus.textContent = "";
         reservationModal.close();
-        successModal.showModal();
+        openModal(successModal);
       } catch (error) {
         formStatus.textContent = "";
         formStatus.classList.add("is-error");
         reservationModal.close();
-        unavailableModal.showModal();
+        openModal(unavailableModal);
       } finally {
         submitButton.disabled = false;
       }
